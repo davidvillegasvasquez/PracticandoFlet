@@ -3,7 +3,7 @@ import asyncio
 import flet as ft
 import httpx
 
-API_URL = "http://localhost:8000/apiauth/auth"
+API_URL = "http://yacambu.localhost:8000/api"
 max_cantidad_renov = 1 #Constantes de la máxima cantidad de renovaciones que se pueden hacer. Candidata para ser importada desde un fichero de constantes.
 class SesionJWT():
     """
@@ -31,7 +31,7 @@ class SesionJWT():
             # Consumo de tu endpoint de DRF
             async with httpx.AsyncClient() as client:
                 response = await client.post(
-                    f"{API_URL}/login/",
+                    f"{API_URL}/token/",
                     json={"email": self.usuario, "password": self.password}
                 )
             

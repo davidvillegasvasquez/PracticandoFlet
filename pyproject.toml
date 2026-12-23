@@ -2,6 +2,6 @@
 name = "envflet82uv"
 version = "0.1.0"
 dependencies = [
-    "flet[all]>=0.86.5",
+    "flet[all]==1.0.0",
 ]
 

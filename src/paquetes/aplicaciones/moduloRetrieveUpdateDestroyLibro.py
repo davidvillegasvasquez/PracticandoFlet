@@ -260,7 +260,7 @@ class PatchLibro(ft.Column):
 
 
 class EliminarLibro(PatchLibro):
-    
+    #Reescribimos el método build para adaptarlo a esta clase:
     def build(self):
         # 1. Run original build
         super().build()  
@@ -269,7 +269,6 @@ class EliminarLibro(PatchLibro):
         for control in self.controls:
             if control not in (self.menuLibros, self.resultado_texto):
                 control.visible = False    
-
         
         #Reescribimos el atributo on_select de menuLibros con el nuevo método:
         self.menuLibros.on_select=self.borrarLibro
@@ -313,7 +312,6 @@ class EliminarLibro(PatchLibro):
                         #Aqui se debe meter un modal y redirigir a home:
                         self.resultado_texto.value = "Libro eliminado exitosamente."
                         self.resultado_texto.color = "green"
-                        #Averiguar como actualizar menuLibros porque esto no lo hace:
                         self.menuLibros.update()
                         self.pag.update()
                         return 

@@ -3,7 +3,8 @@ import asyncio
 import httpx
 from paquetes.controles.tablas.datatables import DataTable1
 
-url_api = "http://127.0.0.1:8000/catalogo/apirest/autores/"
+#url_api = "http://127.0.0.1:8000/catalogo/apirest/autores/"
+url_api = "http://yacambu.localhost:8000/api/autores/"
 
 class ConsultarAutorYsusLibros(ft.Column):
     def __init__(self, pagina, sesion):
